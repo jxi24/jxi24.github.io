@@ -2,7 +2,7 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Event generators and software tools for collider and neutrino physics.
 nav: true
 nav_order: 3
 display_categories: [Collider, Neutrino]
