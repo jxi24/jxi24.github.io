@@ -1002,6 +1002,23 @@ footer.sticky-bottom {
     img {
       width: 100%;
     }
+
+    .card-img-top {
+      height: 200px;
+      object-fit: contain;
+      padding: 1rem;
+    }
+  }
+
+  .card-img-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+    font-size: 3.5rem;
+    color: var(--global-theme-color);
+    background-color: var(--global-code-bg-color);
+    border-radius: calc(0.25rem - 1px) calc(0.25rem - 1px) 0 0;
   }
 
   .col {
@@ -1013,14 +1030,24 @@ footer.sticky-bottom {
     width: 250px;
     margin-bottom: 10px;
   }
+}
 
-  h2.category {
-    color: var(--global-divider-color);
-    border-bottom: 1px solid var(--global-divider-color);
-    padding-top: 0.5rem;
-    margin-top: 2rem;
-    margin-bottom: 1rem;
-    text-align: right;
+.projects h2.category,
+.other-code-section h2.category {
+  display: inline-block;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--global-text-color);
+  border-bottom: 2px solid var(--global-theme-color);
+  padding-bottom: 0.4rem;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+// Hide publication thumbnails on phones so each entry stays compact
+@media (max-width: 575.98px) {
+  ol.bibliography .abbr .preview {
+    display: none;
   }
 }
 
