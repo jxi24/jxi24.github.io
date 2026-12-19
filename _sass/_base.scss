@@ -377,6 +377,59 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
+// Social (under profile photo)
+
+.profile-social {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35rem 0.85rem;
+  margin-top: 0.75rem;
+  font-size: 1.5rem;
+
+  a {
+    i::before {
+      color: var(--global-text-color);
+      transition: color 0.2s ease-in-out;
+    }
+
+    &:hover i::before {
+      color: var(--global-theme-color);
+    }
+  }
+}
+
+// Other code cards (projects page)
+
+.other-code-card {
+  color: var(--global-text-color);
+  background-color: var(--global-card-bg-color);
+  border: 1px solid var(--global-divider-color);
+  transition: border-color 0.2s ease-in-out;
+
+  &:hover {
+    text-decoration: none;
+    color: var(--global-text-color);
+    border-color: var(--global-theme-color);
+  }
+
+  .card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--global-theme-color);
+
+    i {
+      color: var(--global-text-color);
+      margin-right: 0.25rem;
+    }
+  }
+
+  .card-text {
+    font-size: 0.95rem;
+    margin-bottom: 0;
+  }
+}
+
 // Social (bottom)
 
 .social {
