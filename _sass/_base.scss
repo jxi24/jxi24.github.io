@@ -809,10 +809,15 @@ footer.sticky-bottom {
         abbr {
           display: inline-block;
           background-color: var(--global-theme-color);
+          color: var(--global-hover-text-color);
+          font-size: 0.8rem;
+          font-weight: 600;
+          letter-spacing: 0.01em;
+          padding: 0.35em 0.6em;
           margin-bottom: 0.5rem;
 
           a {
-            color: white;
+            color: var(--global-hover-text-color);
 
             &:hover {
               text-decoration: none;
