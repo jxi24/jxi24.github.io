@@ -119,10 +119,14 @@ Findings from a rendered review of the site at desktop and mobile widths. Work i
 
 ### Step 2 — Navigation
 
-- [ ] **Merge Projects and Repositories into one "Software" page** — they describe the same codes, so the split doubles the clicks.
-- [ ] **Add a "Group" / "Join us" page** for prospective students and postdocs, and link it from the home page.
-- [ ] **Target nav:** About · Research · Publications · Software · Teaching · Group · CV.
-- [ ] **Compact social links** — move them under the profile photo or into the navbar (`enable_navbar_social: true`); the current icons at the page bottom are oversized.
+- [x] **Merge Repositories into Projects** — kept the "Projects" name; repositories without their own project page are listed as "Other code" cards driven by `_data/repositories.yml`. `/repositories/` redirects to `/projects/#other-code`.
+- [x] **Add a Group page** (`/group/`) — current members; no recruiting call for now (revisit if funding changes).
+- [ ] **Group page: add collaborators** (commented-out section in `_pages/group.md`).
+- [x] **Nav:** About · Publications · Projects · Teaching · Group · CV · Profiles.
+- [x] **Compact social links** — small icon row under the profile photo instead of large icons at the bottom of the home page.
+- [x] **Teaching page in nav** — PHY 222 terms listed.
+- [ ] **Teaching page: add course description, schools & lectures, mentoring** (commented-out sections in `_pages/teaching.md`).
+- [ ] **Profile photo** — replace `assets/img/prof_pic.jpg` with the LinkedIn/headshot photo once provided.
 
 ### Step 3 — Home page redesign and visual polish
 
@@ -140,3 +144,29 @@ Findings from a rendered review of the site at desktop and mobile widths. Work i
 - [ ] **Topic filters** (Selected, Collider, Neutrino, ML/Computing) using the BibTeX `keywords` field with `bib_search`.
 - [ ] **Collapsible abstracts** for the 10–15 key papers (no entry has an `abstract` yet).
 - [ ] **Compress publication previews** — the folder is 11 MB with single images up to ~950 KB; convert to WebP or enable the `imagemagick` responsive-image setting.
+
+### Step 5 — Dynamic & interactive features (future; refine before starting)
+
+Options to evaluate when we get here. GitHub Pages serves static files only, so each runs at build time, in the visitor's browser, or via an embedded service.
+
+**Extend the nightly sync** (`sync-publications.yml` already runs daily at 06:30 UTC and adds new papers from InspireHEP/ORCID):
+
+- [ ] Build citation counts into the page at sync time instead of loading InspireHEP badge images in the browser
+- [ ] Auto-create a `_news` item when a new paper is added
+- [ ] Pull talks (Indico/INSPIRE) into a Talks section
+
+**Client-side live data:**
+
+- [ ] Latest release versions of Achilles / Pepper / NuHepMC on project pages
+
+**Embedded services:**
+
+- [ ] Comments via giscus — `giscus` block in `_config.yml` is unconfigured, yet `sherpa.md` sets `giscus_comments: true`; configure or remove
+- [ ] Office-hours booking/calendar for PHY 222 (Calendly or Google Calendar embed)
+- [ ] Contact form (Formspree / Google Form) to reduce exposure of the email address
+
+**Interactive physics in the browser:**
+
+- [ ] Runnable notebooks for PHY 222 materials (JupyterLite / Pyodide)
+- [ ] Interactive plots (Plotly / Observable) for cross sections and distributions
+- [ ] WebAssembly demo of a small C++ component (e.g. part of an event generator) on a project page

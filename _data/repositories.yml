@@ -1,12 +1,27 @@
-github_repos:
-  - AchillesGen/Achilles
-  - NuHepMC/Spec
-  - NuHepMC/cpputils
-  - jxi24/NuGeometry
-  - jxi24/HEPReference
-
-gitlab_repos:
-  - spice-mc/Chili
-  - spice-mc/Pepper
-  - resbos2/resbos2
-  - i-flow/i-flow
+# Code shown in the "Other code" section of /projects/.
+# Achilles, Pepper, ResBos2 and Sherpa link to their source from their own project pages.
+other_code:
+  - name: NuHepMC/Spec
+    url: https://github.com/NuHepMC/Spec
+    host: github
+    description: The NuHepMC specification — a standard event-record format for neutrino event generators, built on HepMC3.
+  - name: NuHepMC/cpputils
+    url: https://github.com/NuHepMC/cpputils
+    host: github
+    description: C++ helper functions for reading, writing and validating NuHepMC event records built on HepMC3.
+  - name: HEPReference
+    url: https://github.com/jxi24/HEPReference
+    host: github
+    description: Builds the bibliography for an event sample, listing the papers behind the physics models recorded in its NuHepMC file.
+  - name: Chili
+    url: https://gitlab.com/spice-mc/Chili
+    host: gitlab
+    description: Common High-energy Integration LIbrary — phase-space generation and integration for collider event simulation.
+  - name: i-flow
+    url: https://gitlab.com/i-flow/i-flow
+    host: gitlab
+    description: High-dimensional integration and sampling with normalizing flows.
+  - name: NuGeometry
+    url: https://github.com/jxi24/NuGeometry
+    host: github
+    description: C++ ray-tracing geometry driver that reads GDML detector geometries, with an interface for running Achilles through them.

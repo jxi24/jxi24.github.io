@@ -63,3 +63,24 @@ horizontal: false
   {% endif %}
 {% endif %}
 </div>
+
+{% if site.data.repositories.other_code %}
+
+<div class="other-code-section">
+  <a id="other-code" href=".#other-code">
+    <h2 class="category">Other code</h2>
+  </a>
+  <div class="other-code row row-cols-1 row-cols-md-2">
+    {% for repo in site.data.repositories.other_code %}
+      <div class="col mb-3">
+        <a class="other-code-card card h-100" href="{{ repo.url }}">
+          <div class="card-body">
+            <h3 class="card-title"><i class="fa-brands fa-{{ repo.host }}"></i> {{ repo.name }}</h3>
+            <p class="card-text">{{ repo.description }}</p>
+          </div>
+        </a>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+{% endif %}

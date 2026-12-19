@@ -1,0 +1,18 @@
+# Group members shown on /group/.
+# Upload images to assets/img/group/ and put the filename in the matching field.
+# Optional per-person fields: photo, topic, website, github, email.
+# Set show_placeholders: false to hide the empty group-photo slot.
+show_placeholders: true
+group_photo: # e.g. group-2026.jpg
+group_photo_caption: # e.g. The group in Spring 2026
+sections:
+  - title: Postdoctoral researchers
+    members:
+      - name: Sam Carey
+        role: Postdoc
+  - title: PhD students
+    members:
+      - name: Joshua McFeeters
+        role: PhD student
+      - name: Josue Olortegui-Revoredo
+        role: PhD student

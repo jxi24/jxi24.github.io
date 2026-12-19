@@ -1,0 +1,17 @@
+# Courses shown on /teaching/.
+# Optional per-course fields: title, description, url, images.
+# Upload course images to assets/img/teaching/ and list them under images
+# (each with file and an optional caption).
+# Set show_placeholders: false to hide the empty image slots.
+show_placeholders: true
+placeholder_count: 3
+courses:
+  - code: PHY 222
+    institution: Michigan State University
+    terms:
+      - Spring 2026
+      - Fall 2026
+      - Spring 2027
+    images:
+    # - file: phy222-demo.jpg
+    #   caption: Lecture demonstration
