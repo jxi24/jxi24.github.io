@@ -133,7 +133,8 @@ Findings from a rendered review of the site at desktop and mobile widths. Work i
 - [ ] **Restructure the home page** — one-line research statement, 3–4 research-area cards (Neutrino–nucleus interactions · Collider precision · GPU/portable event generation · ML for phase space), a short News section, then a compact selected-papers list.
 - [x] **Fix mobile layout** — publication thumbnails are hidden below 576px, so entries stay compact on phones.
 - [x] **Even out project cards** — fixed 200px image area with `object-fit: contain`; cards without an image get an icon placeholder.
-- [ ] **NuHepMC project image** — replace the icon placeholder with real artwork.
+- [ ] **NuHepMC and NuGeometry project images** — replace the icon placeholders with real artwork.
+- [ ] **NuGeometry project page** — add motivation, features, status and an example (placeholder comment in `_projects/nugeometry.md`).
 - [x] **Make project category headings readable** — the faint, right-aligned "Collider"/"Neutrino" labels are low-contrast; use normal left-aligned headings.
 - [x] **Set `footer_fixed: false`** — the fixed footer permanently occupies the bottom of the viewport.
 - [x] **Replace `github-readme-stats` repo cards** with native cards driven by descriptions in `repositories.yml`; the public service is often rate-limited and shows broken images.
