@@ -94,3 +94,49 @@
 - [ ] **Add an abstract/blurb to featured publications** — al-folio supports an `abstract` field in BibTeX entries that appears as a collapsible on the publications page. Adding it to the 10–15 most important papers improves accessibility for non-specialists.
 
 - [ ] **Accessibility and performance** — once content is filled in, run the Lighthouse and axe CI checks locally to catch any contrast or heading-structure issues introduced by new content.
+
+---
+
+## Style & Navigation Review (Dec 2026)
+
+Findings from a rendered review of the site at desktop and mobile widths. Work in four steps.
+
+### Step 1 — Quick fixes: visible bugs, template leftovers, accent color
+
+- [x] **Fix stray `contact_note` text** — the `# You can even add a little note…` line sat inside a YAML `>` block, so it rendered on the home page under the social icons.
+- [x] **Replace placeholder page descriptions** on Projects ("A growing collection of your cool projects.") and CV ("This is a description of the page…").
+- [x] **Fix the "External" dropdown** — it linked to the inspirehep.net and arxiv.org home pages. Renamed it "Profiles" and pointed it at the INSPIRE author page, Google Scholar and ORCID.
+- [x] **Remove the empty CV TOC sidebar** (`toc: sidebar: left` left a blank column).
+- [x] **Standardize venue abbreviations** in `papers.bib` (e.g. `Phys.Rev.D` vs `Phys.Rev.D.` produced different badges).
+- [x] **Replace al-folio config leftovers** — site `description`, `keywords`, `blog_name`, `blog_description`, `disqus_shortname`, and the "Photos from Unsplash" footer credit.
+- [x] **Remove the demo Medium feed** (`external_sources`) — it was fetched on every build and breaks offline builds.
+- [x] **Enable link previews** — `serve_og_meta`, `serve_schema_org`, and `og_image` set to the profile photo.
+- [x] **Delete demo files** — `_posts_original/`, `_pages/about_einstein.md`, `assets/pdf/example_pdf.pdf`, demo `_news` items, unused `_data/cv.yml`, demo `assets/jupyter/blog.ipynb`.
+- [x] **Official MSU colors** — accent is MSU Kelly Green (`#008208`, 5.0:1 on white) in light mode and MSU Lime Green (`#7BBD00`, 7.4:1) in dark mode, from the [MSU web palette](https://brand.msu.edu/visual/color-palette); Spartan Green (`#18453B`) is defined for future use. Venue badges use dark text in dark mode so they stay readable.
+- [x] **Enable Google Analytics** — `enable_google_analytics: true` with the existing measurement ID.
+- [ ] **Replace the al-folio `README.md`** with a short site-specific one; then `readme_preview/` can go. `lighthouse_results/` holds al-folio's demo reports; either run `lighthouse-badger.yml` to regenerate them for this site or remove both.
+- [ ] **Clean up `_data/venues.yml`** — it still holds al-folio demo entries (`AJP`, `Vision`).
+
+### Step 2 — Navigation
+
+- [ ] **Merge Projects and Repositories into one "Software" page** — they describe the same codes, so the split doubles the clicks.
+- [ ] **Add a "Group" / "Join us" page** for prospective students and postdocs, and link it from the home page.
+- [ ] **Target nav:** About · Research · Publications · Software · Teaching · Group · CV.
+- [ ] **Compact social links** — move them under the profile photo or into the navbar (`enable_navbar_social: true`); the current icons at the page bottom are oversized.
+
+### Step 3 — Home page redesign and visual polish
+
+- [ ] **Restructure the home page** — one-line research statement, 3–4 research-area cards (Neutrino–nucleus interactions · Collider precision · GPU/portable event generation · ML for phase space), a short News section, then a compact selected-papers list.
+- [ ] **Fix mobile layout** — selected-publication thumbnails render full width, making the home page ~5,300px tall at 390px. Hide or shrink thumbnails below the `md` breakpoint.
+- [ ] **Even out project cards** — fixed image height with `object-fit: contain`; add a NuHepMC image.
+- [ ] **Make project category headings readable** — the faint, right-aligned "Collider"/"Neutrino" labels are low-contrast; use normal left-aligned headings.
+- [ ] **Set `footer_fixed: false`** — the fixed footer permanently occupies the bottom of the viewport.
+- [ ] **Replace `github-readme-stats` repo cards** with native cards driven by descriptions in `repositories.yml`; the public service is often rate-limited and shows broken images.
+- [ ] **Per-venue badge colors** via `_data/venues.yml`.
+
+### Step 4 — Publications page
+
+- [ ] **Year jump links** at the top of the list.
+- [ ] **Topic filters** (Selected, Collider, Neutrino, ML/Computing) using the BibTeX `keywords` field with `bib_search`.
+- [ ] **Collapsible abstracts** for the 10–15 key papers (no entry has an `abstract` yet).
+- [ ] **Compress publication previews** — the folder is 11 MB with single images up to ~950 KB; convert to WebP or enable the `imagemagick` responsive-image setting.

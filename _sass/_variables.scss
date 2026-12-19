@@ -23,6 +23,10 @@ $light-purple-color: color.adjust($purple-color, $lightness: 25%);
 $pink-color: #f92080 !default;
 $pink-color-light: #ffdddd !default;
 $yellow-color: #efcc00 !default;
+// Official MSU web palette (https://brand.msu.edu/visual/color-palette)
+$msu-spartan-green: #18453b !default;
+$msu-kelly-green: #008208 !default; // 5.0:1 on white
+$msu-lime-green: #7bbd00 !default; // 7.4:1 on the dark-mode background
 
 $grey-color: #828282 !default;
 $grey-color-light: color.adjust($grey-color, $lightness: 40%);
