@@ -112,8 +112,8 @@ Findings from a rendered review of the site at desktop and mobile widths. Work i
 - [x] **Remove the demo Medium feed** (`external_sources`) — it was fetched on every build and breaks offline builds.
 - [x] **Enable link previews** — `serve_og_meta`, `serve_schema_org`, and `og_image` set to the profile photo.
 - [x] **Delete demo files** — `_posts_original/`, `_pages/about_einstein.md`, `assets/pdf/example_pdf.pdf`, demo `_news` items, unused `_data/cv.yml`, demo `assets/jupyter/blog.ipynb`.
-- [x] **Own accent color** — replaced the al-folio magenta/cyan with MSU green (`#18453B`, light) and a light green (`#7BC8A4`, dark).
-- [ ] **Decide on Google Analytics** — an ID is set but `enable_google_analytics: false`. Enable it or remove the ID.
+- [x] **Official MSU colors** — accent is MSU Kelly Green (`#008208`, 5.0:1 on white) in light mode and MSU Lime Green (`#7BBD00`, 7.4:1) in dark mode, from the [MSU web palette](https://brand.msu.edu/visual/color-palette); Spartan Green (`#18453B`) is defined for future use. Venue badges use dark text in dark mode so they stay readable.
+- [x] **Enable Google Analytics** — `enable_google_analytics: true` with the existing measurement ID.
 - [ ] **Replace the al-folio `README.md`** with a short site-specific one; then `readme_preview/` can go. `lighthouse_results/` holds al-folio's demo reports; either run `lighthouse-badger.yml` to regenerate them for this site or remove both.
 - [ ] **Clean up `_data/venues.yml`** — it still holds al-folio demo entries (`AJP`, `Vision`).
 
