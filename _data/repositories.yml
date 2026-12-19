@@ -1,6 +1,10 @@
 # Code shown in the "Other code" section of /projects/.
-# Repositories that already have a project page (Achilles, NuHepMC/Spec, Pepper, ResBos2, Sherpa) link to their source from that page.
+# Achilles, Pepper, ResBos2 and Sherpa link to their source from their own project pages.
 other_code:
+  - name: NuHepMC/Spec
+    url: https://github.com/NuHepMC/Spec
+    host: github
+    description: The NuHepMC specification — a standard event-record format for neutrino event generators, built on HepMC3.
   - name: NuHepMC/cpputils
     url: https://github.com/NuHepMC/cpputils
     host: github
@@ -20,4 +24,4 @@ other_code:
   - name: NuGeometry
     url: https://github.com/jxi24/NuGeometry
     host: github
-    description: "[Description needed]"
+    description: C++ ray-tracing geometry driver that reads GDML detector geometries, with an interface for running Achilles through them.

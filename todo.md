@@ -119,10 +119,14 @@ Findings from a rendered review of the site at desktop and mobile widths. Work i
 
 ### Step 2 — Navigation
 
-- [ ] **Merge Projects and Repositories into one "Software" page** — they describe the same codes, so the split doubles the clicks.
-- [ ] **Add a "Group" / "Join us" page** for prospective students and postdocs, and link it from the home page.
-- [ ] **Target nav:** About · Research · Publications · Software · Teaching · Group · CV.
-- [ ] **Compact social links** — move them under the profile photo or into the navbar (`enable_navbar_social: true`); the current icons at the page bottom are oversized.
+- [x] **Merge Repositories into Projects** — kept the "Projects" name; repositories without their own project page are listed as "Other code" cards driven by `_data/repositories.yml`. `/repositories/` redirects to `/projects/#other-code`.
+- [x] **Add a Group page** (`/group/`) — current members; no recruiting call for now (revisit if funding changes).
+- [ ] **Group page: add collaborators** (commented-out section in `_pages/group.md`).
+- [x] **Nav:** About · Publications · Projects · Teaching · Group · CV · Profiles.
+- [x] **Compact social links** — small icon row under the profile photo instead of large icons at the bottom of the home page.
+- [x] **Teaching page in nav** — PHY 222 terms listed.
+- [ ] **Teaching page: add course description, schools & lectures, mentoring** (commented-out sections in `_pages/teaching.md`).
+- [ ] **Profile photo** — replace `assets/img/prof_pic.jpg` with the LinkedIn/headshot photo once provided.
 
 ### Step 3 — Home page redesign and visual polish
 
