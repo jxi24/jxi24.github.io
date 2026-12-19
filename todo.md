@@ -114,7 +114,7 @@ Findings from a rendered review of the site at desktop and mobile widths. Work i
 - [x] **Delete demo files** — `_posts_original/`, `_pages/about_einstein.md`, `assets/pdf/example_pdf.pdf`, demo `_news` items, unused `_data/cv.yml`, demo `assets/jupyter/blog.ipynb`.
 - [x] **Own accent color** — replaced the al-folio magenta/cyan with MSU green (`#18453B`, light) and a light green (`#7BC8A4`, dark).
 - [ ] **Decide on Google Analytics** — an ID is set but `enable_google_analytics: false`. Enable it or remove the ID.
-- [ ] **Replace the al-folio `README.md`** with a short site-specific one; then `readme_preview/` can go. `lighthouse_results/` and `lighthouse-badger.yml` (which targets a `master` branch that does not exist) should be fixed or removed together.
+- [ ] **Replace the al-folio `README.md`** with a short site-specific one; then `readme_preview/` can go. `lighthouse_results/` holds al-folio's demo reports; either run `lighthouse-badger.yml` to regenerate them for this site or remove both.
 - [ ] **Clean up `_data/venues.yml`** — it still holds al-folio demo entries (`AJP`, `Vision`).
 
 ### Step 2 — Navigation
