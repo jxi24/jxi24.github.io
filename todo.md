@@ -144,3 +144,29 @@ Findings from a rendered review of the site at desktop and mobile widths. Work i
 - [ ] **Topic filters** (Selected, Collider, Neutrino, ML/Computing) using the BibTeX `keywords` field with `bib_search`.
 - [ ] **Collapsible abstracts** for the 10–15 key papers (no entry has an `abstract` yet).
 - [ ] **Compress publication previews** — the folder is 11 MB with single images up to ~950 KB; convert to WebP or enable the `imagemagick` responsive-image setting.
+
+### Step 5 — Dynamic & interactive features (future; refine before starting)
+
+Options to evaluate when we get here. GitHub Pages serves static files only, so each runs at build time, in the visitor's browser, or via an embedded service.
+
+**Extend the nightly sync** (`sync-publications.yml` already runs daily at 06:30 UTC and adds new papers from InspireHEP/ORCID):
+
+- [ ] Build citation counts into the page at sync time instead of loading InspireHEP badge images in the browser
+- [ ] Auto-create a `_news` item when a new paper is added
+- [ ] Pull talks (Indico/INSPIRE) into a Talks section
+
+**Client-side live data:**
+
+- [ ] Latest release versions of Achilles / Pepper / NuHepMC on project pages
+
+**Embedded services:**
+
+- [ ] Comments via giscus — `giscus` block in `_config.yml` is unconfigured, yet `sherpa.md` sets `giscus_comments: true`; configure or remove
+- [ ] Office-hours booking/calendar for PHY 222 (Calendly or Google Calendar embed)
+- [ ] Contact form (Formspree / Google Form) to reduce exposure of the email address
+
+**Interactive physics in the browser:**
+
+- [ ] Runnable notebooks for PHY 222 materials (JupyterLite / Pyodide)
+- [ ] Interactive plots (Plotly / Observable) for cross sections and distributions
+- [ ] WebAssembly demo of a small C++ component (e.g. part of an event generator) on a project page
