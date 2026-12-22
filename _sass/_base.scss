@@ -377,6 +377,23 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
+// Home page research statement
+
+.post-header .tagline {
+  font-size: 1.2rem;
+  line-height: 1.5;
+  margin: 1rem 0 2rem;
+  padding-left: 0.9rem;
+  border-left: 3px solid var(--global-theme-color);
+  color: var(--global-text-color);
+  max-width: 48rem;
+
+  @media (max-width: 575.98px) {
+    font-size: 1.05rem;
+    margin-bottom: 1.5rem;
+  }
+}
+
 // Social (under profile photo)
 
 .profile-social {

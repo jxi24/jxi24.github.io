@@ -8,7 +8,7 @@ middle_name: P.
 last_name: Isaacson
 email: isaacs21@msu.edu
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Joshua Isaacson, Assistant Professor at Michigan State University, develops computational tools for high-energy and neutrino physics.
+  I build theory-driven event generators with quantified uncertainties, connecting fundamental physics directly to experiment at the LHC and next-generation neutrino experiments such as DUNE.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
