@@ -1,5 +1,5 @@
 # Code shown in the "Other code" section of /projects/.
-# Achilles, Pepper, ResBos2 and Sherpa link to their source from their own project pages.
+# Achilles, NuGeometry, Pepper, ResBos2 and Sherpa link to their source from their own project pages.
 other_code:
   - name: NuHepMC/Spec
     url: https://github.com/NuHepMC/Spec
@@ -21,7 +21,3 @@ other_code:
     url: https://gitlab.com/i-flow/i-flow
     host: gitlab
     description: High-dimensional integration and sampling with normalizing flows.
-  - name: NuGeometry
-    url: https://github.com/jxi24/NuGeometry
-    host: github
-    description: C++ ray-tracing geometry driver that reads GDML detector geometries, with an interface for running Achilles through them.

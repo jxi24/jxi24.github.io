@@ -12,6 +12,9 @@ layout: default
       {% endif %}
     </h1>
     <p class="desc">{{ page.subtitle }}</p>
+    {% if page.tagline %}
+      <p class="tagline">{{ page.tagline }}</p>
+    {% endif %}
   </header>
 
   <article>

@@ -115,7 +115,7 @@ Findings from a rendered review of the site at desktop and mobile widths. Work i
 - [x] **Official MSU colors** — accent is MSU Kelly Green (`#008208`, 5.0:1 on white) in light mode and MSU Lime Green (`#7BBD00`, 7.4:1) in dark mode, from the [MSU web palette](https://brand.msu.edu/visual/color-palette); Spartan Green (`#18453B`) is defined for future use. Venue badges use dark text in dark mode so they stay readable.
 - [x] **Enable Google Analytics** — `enable_google_analytics: true` with the existing measurement ID.
 - [ ] **Replace the al-folio `README.md`** with a short site-specific one; then `readme_preview/` can go. `lighthouse_results/` holds al-folio's demo reports; either run `lighthouse-badger.yml` to regenerate them for this site or remove both.
-- [ ] **Clean up `_data/venues.yml`** — it still holds al-folio demo entries (`AJP`, `Vision`).
+- [x] **Clean up `_data/venues.yml`** — it still holds al-folio demo entries (`AJP`, `Vision`).
 
 ### Step 2 — Navigation
 
@@ -131,12 +131,14 @@ Findings from a rendered review of the site at desktop and mobile widths. Work i
 ### Step 3 — Home page redesign and visual polish
 
 - [ ] **Restructure the home page** — one-line research statement, 3–4 research-area cards (Neutrino–nucleus interactions · Collider precision · GPU/portable event generation · ML for phase space), a short News section, then a compact selected-papers list.
-- [ ] **Fix mobile layout** — selected-publication thumbnails render full width, making the home page ~5,300px tall at 390px. Hide or shrink thumbnails below the `md` breakpoint.
-- [ ] **Even out project cards** — fixed image height with `object-fit: contain`; add a NuHepMC image.
-- [ ] **Make project category headings readable** — the faint, right-aligned "Collider"/"Neutrino" labels are low-contrast; use normal left-aligned headings.
-- [ ] **Set `footer_fixed: false`** — the fixed footer permanently occupies the bottom of the viewport.
-- [ ] **Replace `github-readme-stats` repo cards** with native cards driven by descriptions in `repositories.yml`; the public service is often rate-limited and shows broken images.
-- [ ] **Per-venue badge colors** via `_data/venues.yml`.
+- [x] **Fix mobile layout** — publication thumbnails are hidden below 576px, so entries stay compact on phones.
+- [x] **Even out project cards** — fixed 200px image area with `object-fit: contain`; cards without an image get an icon placeholder.
+- [ ] **NuHepMC and NuGeometry project images** — replace the icon placeholders with real artwork.
+- [ ] **NuGeometry project page** — add motivation, features, status and an example (placeholder comment in `_projects/nugeometry.md`).
+- [x] **Make project category headings readable** — the faint, right-aligned "Collider"/"Neutrino" labels are low-contrast; use normal left-aligned headings.
+- [x] **Set `footer_fixed: false`** — the fixed footer permanently occupies the bottom of the viewport.
+- [x] **Replace `github-readme-stats` repo cards** with native cards driven by descriptions in `repositories.yml`; the public service is often rate-limited and shows broken images.
+- [ ] **Per-venue badge colors** via `_data/venues.yml` (optional; needs colors that work in light and dark mode).
 
 ### Step 4 — Publications page
 

@@ -4,6 +4,8 @@ title: About
 permalink: /
 subtitle: <a href='https://pa.msu.edu/'>Department of Physics and Astronomy, Michigan State University</a>. 567 Wilson Rd, East Lansing, MI 48824.
 
+tagline: I build theory-driven event generators with quantified uncertainties, connecting fundamental physics directly to experiment at the LHC and next-generation neutrino experiments such as DUNE.
+
 profile:
   align: right
   image: prof_pic.jpg
